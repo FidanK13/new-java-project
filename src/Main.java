@@ -20,5 +20,9 @@ public class Main {
 
         // 5. folder silmek
         Util.deleteFolder("C:/Users/fidan/Documents/io/new package");
+
+        // 6. gitde branch merge etmek uchun yeni line
+        System.out.println("Git is set up");
+
     }
 }
